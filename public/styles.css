@@ -1,0 +1,3 @@
+body { font-family: system-ui, sans-serif; margin: 24px; }
+header { display:flex; align-items:center; justify-content:space-between }
+.card { border:1px solid #ddd; padding:12px; border-radius:6px; margin-bottom:12px }
